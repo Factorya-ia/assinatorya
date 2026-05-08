@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Termos de Uso — Assinatorya</title>
+<style>
+  body { font-family: -apple-system, system-ui, "Segoe UI", Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; color: #1a1a1a; line-height: 1.65; }
+  h1 { font-size: 28px; font-weight: 700; color: #0062FF; margin-bottom: 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 18px; font-weight: 600; color: #2C3E50; margin-top: 32px; padding-bottom: 8px; border-bottom: 1px solid #E5E7EB; }
+  p, li { font-size: 15px; }
+  .meta { font-size: 13px; color: #6B7280; margin-bottom: 28px; }
+  ul { padding-left: 22px; }
+  a { color: #0062FF; }
+  .footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #E5E7EB; font-size: 12px; color: #6B7280; }
+</style>
+</head>
+<body>
+<h1>Termos de Uso da Assinatorya</h1>
+<p class="meta">Última atualização: 8 de maio de 2026 · Versão 1.0</p>
+
+<p>A <strong>Assinatorya</strong> é uma plataforma de assinatura eletrônica de documentos operada por <strong>Instituto Innvicton Ltda</strong> (CNPJ 23.285.285/0001-50), parte do ecossistema Factorya. Estes Termos regem o uso do serviço por assinantes e pelos signatários de documentos.</p>
+
+<h2>1. Validade jurídica das assinaturas</h2>
+<p>Os documentos assinados eletronicamente através da Assinatorya têm validade jurídica plena, nos termos:</p>
+<ul>
+  <li><strong>Medida Provisória n.º 2.200-2/2001, art. 10, §2º</strong> — assinatura eletrônica em sentido amplo, admitida como prova entre as partes ou contra a parte a quem se opõe;</li>
+  <li><strong>Lei n.º 14.063/2020</strong> — disciplina o uso de assinaturas eletrônicas simples, avançadas e qualificadas em interações com entes públicos e em atos jurídicos privados;</li>
+  <li><strong>Código Civil, art. 107 e art. 219</strong> — princípio da liberdade de forma e da declaração de vontade.</li>
+</ul>
+<p>A Assinatorya, na configuração padrão, gera <strong>assinatura eletrônica avançada</strong>, com (i) identificação do signatário por endereço de e-mail confirmado e código de verificação 2FA; (ii) hash criptográfico SHA-256 do documento original e do resultado; (iii) carimbo de tempo confiável (Timestamp Authority RFC 3161); (iv) assinatura PKCS#7 do conjunto pelo certificado próprio Assinatorya; (v) trilha de auditoria completa.</p>
+
+<h2>2. Aceite e identificação do signatário</h2>
+<p>Antes de assinar, o signatário declara estar ciente de que está formalizando uma manifestação de vontade juridicamente vinculante. O ato de clicar no botão "Assinar" equivale, para todos os fins legais, à aposição manual da assinatura, conforme jurisprudência consolidada do STJ (REsp 1.495.920/DF e correlatos).</p>
+<p>O signatário é identificado por meio de: endereço de e-mail confirmado, código de verificação 2FA por e-mail, endereço IP, user agent, fuso horário e momento exato da assinatura. Estes dados compõem a trilha de auditoria que acompanha o documento.</p>
+
+<h2>3. Integridade do documento</h2>
+<p>A Assinatorya calcula e registra o hash SHA-256 do documento original e do resultado assinado. Qualquer alteração posterior no PDF assinado invalida a verificação do hash. A trilha de auditoria pode ser verificada publicamente em <a href="https://sign.factorya.com.br/verify">sign.factorya.com.br/verify</a> mediante o hash do documento.</p>
+
+<h2>4. Retenção de dados</h2>
+<p>Os documentos assinados, trilhas de auditoria e logs de conexão são retidos pelo prazo de <strong>10 (dez) anos</strong>, contados da data da assinatura, em consonância com o Código Civil (prazo prescricional máximo) e o Marco Civil da Internet (Lei 12.965/2014). Os dados pessoais coletados são tratados conforme a <a href="/privacidade">Política de Privacidade</a>.</p>
+
+<h2>5. Responsabilidades do signatário</h2>
+<ul>
+  <li>Manter sigilo das credenciais de acesso ao e-mail utilizado para receber o convite de assinatura;</li>
+  <li>Conferir o conteúdo do documento antes de assinar — a assinatura é irrevogável;</li>
+  <li>Comunicar imediatamente qualquer suspeita de uso não autorizado;</li>
+  <li>Não utilizar a plataforma para fins ilícitos.</li>
+</ul>
+
+<h2>6. Limitação de responsabilidade</h2>
+<p>A Assinatorya é uma ferramenta tecnológica. A responsabilidade pelo conteúdo dos documentos assinados é exclusivamente das partes envolvidas. A plataforma garante a integridade técnica do processo de assinatura e a disponibilidade do serviço, não respondendo pelos efeitos contratuais ou civis dos documentos.</p>
+
+<h2>7. Privacidade e LGPD</h2>
+<p>O tratamento de dados pessoais é regido pela nossa <a href="/privacidade">Política de Privacidade</a>, em conformidade com a Lei n.º 13.709/2018 (LGPD).</p>
+
+<h2>8. Foro</h2>
+<p>Fica eleito o <strong>Foro da Comarca de Itapema, Estado de Santa Catarina</strong>, para dirimir quaisquer controvérsias decorrentes destes Termos, com renúncia expressa a qualquer outro, por mais privilegiado que seja.</p>
+
+<h2>9. Tecnologia</h2>
+<p>A Assinatorya utiliza componentes de software open source auditados, com licença AGPL-3.0, mantidos e customizados pelo Instituto Innvicton Ltda. O código fonte modificado está disponível publicamente em <a href="https://github.com/Factorya-ia/assinatorya">github.com/Factorya-ia/assinatorya</a>, em cumprimento à licença.</p>
+
+<div class="footer">
+Instituto Innvicton Ltda · CNPJ 23.285.285/0001-50 · Rua 616, n.º 78, Sala 1702, Tabuleiro, Itapema/SC · contato@factorya.com.br
+</div>
+</body>
+</html>

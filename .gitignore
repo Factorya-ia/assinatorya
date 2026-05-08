@@ -1,0 +1,10 @@
+*.log
+*.tmp
+.env
+.env.local
+*.p12
+*.pem
+*.key
+node_modules/
+tmp/
+log/

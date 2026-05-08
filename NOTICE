@@ -1,0 +1,17 @@
+Assinatorya
+Copyright (c) 2026 Instituto Innvicton Ltda
+
+This product is a fork of DocuSeal:
+https://github.com/docusealco/docuseal
+Copyright (c) DocuSeal Inc.
+Licensed under the GNU Affero General Public License v3.0
+
+Original DocuSeal source code, design and majority of functionality
+remain copyright of DocuSeal Inc. Modifications, customizations,
+hardening and integrations specific to Brazilian legal framework
+are copyright of Instituto Innvicton Ltda and are documented in
+PATCHES.md.
+
+The Assinatorya brand, logo and visual identity are property of
+Factorya / Instituto Innvicton Ltda and are not included in the
+AGPL-3.0 license grant; reuse requires written permission.
